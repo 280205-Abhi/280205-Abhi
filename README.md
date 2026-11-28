@@ -58,7 +58,7 @@ Multimodal screening support combining **brain MRI, the M-CHAT-R questionnaire a
 
 `Python` `PyTorch` `FastAPI` `React` `SHAP`
 
-### 🌐 OpenSource Pulse *(in progress)*
+### 🌐 [OpenSource Pulse](https://github.com/280205-Abhi/opensource-pulse)
 What makes open-source projects thrive or go quiet, analysed via the GitHub REST API.
 
 - Collected metadata for **800 public repos** across 8 languages (active, dormant and archived)
